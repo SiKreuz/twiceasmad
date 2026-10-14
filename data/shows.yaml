@@ -17,6 +17,12 @@ shows:
     venue: "Kurpark Kiefersfelden"
     city: "Kiefersfelden"
 
+  - name: "Märchenbazar"
+    date: "2026-12-12"
+    venue: "Märchenbazar"
+    city: "München"
+    tickets: "free"
+
   - name: "Mondscheinexpress"
     date: "2026-12-11"
     venue: "Bahnwärter Thiel"

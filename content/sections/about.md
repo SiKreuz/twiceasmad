@@ -19,6 +19,4 @@ Es ist ein Zustand.
 
 Nach ihrem Debütalbum Stranieri (2025) und der gleichnamigen Tour - mit ausverkaufter Import Export Show in München - war die Band von November 2025 bis Januar 2026 als Support von [Monobo Son](https://www.monoboson.com/) auf deren „Bitte Noch Meer“-Tour unterwegs.
 
-Diesen Sommer folgen weitere Festivals, bevor im Herbst 2026 die nächste eigene Tour ansteht - erstmals auch in Berlin, Hamburg und Leipzig.
-
 {{< img src="images/pressebild.jpg" alt="twiceasmad – Pressebild der Band aus München" width="960" >}}

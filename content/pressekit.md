@@ -7,7 +7,7 @@ robots: "noindex, follow"
 # Kurzfakten für das Factsheet – frei editierbar.
 factsheet:
   - label: "Besetzung"
-    value: "7-köpfig – mit Bläsern & Rap"
+    value: "6-köpfig – mit Bläsern & Rap"
   - label: "Herkunft"
     value: "München"
   - label: "Gegründet"
@@ -53,4 +53,4 @@ downloads:
     icon: "file-earmark-pdf"
 ---
 
-twiceasmad ist eine siebenköpfige Indie-Pop-Band aus München – mit wuchtigen Bläsern, bissigem Rap und einer kompromisslosen Live-DNA. Irgendwo zwischen [Bilderbuch](https://www.bilderbuch-musik.at/), [SEEED](https://www.seeed.de/) und [Von Wegen Lisbeth](https://vonwegenlisbeth.de/) entsteht ein dicker, ehrlicher Deutschpop-Sound. Nach dem Debütalbum „Stranieri“ (2025) und der Support-Tour mit Monobo Son ist die Band 2026 mit der „Yab Yum Tour“ durch Deutschland, Österreich und die Schweiz unterwegs.
+twiceasmad ist eine sechsköpfige Indie-Pop-Band aus München – mit wuchtigen Bläsern, bissigem Rap und einer kompromisslosen Live-DNA. Irgendwo zwischen [Bilderbuch](https://www.bilderbuch-musik.at/), [SEEED](https://www.seeed.de/) und [Von Wegen Lisbeth](https://vonwegenlisbeth.de/) entsteht ein dicker, ehrlicher Deutschpop-Sound. Nach dem Debütalbum „Stranieri“ (2025) und der Support-Tour mit Monobo Son ist die Band 2026 mit der „Yab Yum Tour“ durch Deutschland, Österreich und die Schweiz unterwegs.

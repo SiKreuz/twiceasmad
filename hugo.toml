@@ -10,8 +10,11 @@ disableKinds = ['taxonomy', 'term']
   priority = 0.5
 
 [imaging]
-  quality = 80
   resampleFilter = 'Lanczos'
+  [imaging.jpeg]
+    quality = 80
+  [imaging.webp]
+    quality = 80
 
 [module]
   [[module.imports]]

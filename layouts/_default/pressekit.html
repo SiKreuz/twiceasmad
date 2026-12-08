@@ -53,6 +53,22 @@
         </div>
     </section>
 
+    <!-- Live-Video -->
+    {{ with .Params.videos }}
+    <section class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Live</h2>
+            </div>
+            <div class="press-videos">
+                {{ range . }}
+                {{ partial "video-player.html" (dict "src" .file "poster" .poster "title" .title) }}
+                {{ end }}
+            </div>
+        </div>
+    </section>
+    {{ end }}
+
     <!-- Songs & Social -->
     <section class="content-section">
         <div class="container">
@@ -181,6 +197,17 @@
 (function () {
   var active = null;
 
+  // A press video starting pauses whichever song is playing.
+  document.querySelectorAll('[data-video-player] video').forEach(function (v) {
+    v.addEventListener('play', function () {
+      if (!active) return;
+      active.audio.pause();
+      active.btn.classList.remove('is-playing');
+      active.btn.setAttribute('aria-label', 'Abspielen');
+      active = null;
+    });
+  });
+
   document.querySelectorAll('.press-player').forEach(function (player) {
     var btn    = player.querySelector('.press-player-btn');
     var bar    = player.querySelector('.press-player-bar');
@@ -232,6 +259,7 @@
           active.btn.classList.remove('is-playing');
           active.btn.setAttribute('aria-label', 'Abspielen');
         }
+        document.querySelectorAll('[data-video-player] video').forEach(function (v) { v.pause(); });
         a.play();
         btn.classList.add('is-playing');
         btn.setAttribute('aria-label', 'Pause');

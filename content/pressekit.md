@@ -19,6 +19,13 @@ factsheet:
   - label: "Debütalbum"
     value: "„Stranieri“ (2025)"
 
+# Live-Videos. MP4 (H.264/AAC, faststart) und Vorschaubild unter assets/video/ ablegen.
+# poster ist optional. Ohne Einträge wird die Sektion ausgeblendet.
+videos:
+  - title: "twiceasmad – Take Five (Live in Wien)"
+    file: "video/take-five-live-in-wien.mp4"
+    poster: "video/take-five-live-in-wien-poster.jpg"
+
 # Die 3 wichtigsten Songs. MP3s unter assets/press/audio/ ablegen.
 # Solange keine Datei vorhanden ist, wird statt des Players "Hörprobe folgt" angezeigt.
 tracks:

@@ -1322,6 +1322,16 @@ altcha-widget {
     margin: 0 auto;
 }
 
+.press-videos {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.press-videos .video-player { margin: 0; }
+
 .press-track {
     background: #fff;
     border: 1px solid rgba(0, 0, 0, 0.06);

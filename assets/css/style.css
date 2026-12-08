@@ -1400,19 +1400,23 @@ altcha-widget {
 .press-player-bar {
     flex: 1;
     position: relative;
-    height: 4px;
+    /* 4px visible track + 10px invisible hit area above and below (border-box) */
+    height: 24px;
     border-radius: 2px;
     background: rgba(var(--color-primary-rgb), 0.15);
     cursor: pointer;
-    /* Extend hit area vertically without affecting layout */
+    /* Extend hit area vertically without affecting layout; content-box keeps
+       the visible track at 4px instead of painting the padding too */
     padding: 10px 0;
     margin: -10px 0;
+    background-clip: content-box;
 }
 
 .press-player-filled {
     position: absolute;
-    inset: 0;
-    right: auto;
+    top: 10px;
+    bottom: 10px;
+    left: 0;
     width: 0%;
     background: linear-gradient(90deg, var(--color-primary-400), var(--color-primary));
     border-radius: 2px;
@@ -1569,5 +1573,123 @@ altcha-widget {
         align-items: flex-start;
         gap: 0.75rem;
         padding: 1.5rem;
+    }
+}
+
+/* Self-hosted video player (video shortcode + main.js).
+   Card and controls mirror the press-kit audio player; the controls row reuses
+   its .press-player-* classes. */
+.video-player {
+    margin: 20px 0;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 14px;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.video-player.is-playing {
+    box-shadow: 0 8px 28px rgba(var(--color-primary-rgb), 0.14);
+    border-color: rgba(var(--color-primary-rgb), 0.2);
+}
+
+.video-player-stage {
+    position: relative;
+    background: #000;
+}
+
+.video-player video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #000;
+}
+
+.video-player.is-enhanced video { cursor: pointer; }
+
+.video-player-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.video-player-overlay:hover {
+    background: var(--color-primary-600);
+    transform: translate(-50%, -50%) scale(1.07);
+    box-shadow: 0 6px 28px rgba(var(--color-primary-rgb), 0.6);
+}
+
+/* Optically centre the play triangle */
+.video-player-overlay svg {
+    display: block;
+    margin-left: 4px;
+}
+
+.video-player-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.9rem 1.1rem;
+}
+
+.video-player-overlay[hidden],
+.video-player-controls[hidden] { display: none; }
+
+.video-player-icon {
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--color-primary);
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease;
+}
+
+.video-player-icon:hover { background: var(--color-primary-100); }
+.video-player-icon svg { display: block; }
+.video-player-icon[hidden] { display: none; }
+
+.video-icon-muted { display: none; }
+.video-player-icon.is-muted .video-icon-sound { display: none; }
+.video-player-icon.is-muted .video-icon-muted { display: block; }
+
+.video-player button:focus-visible,
+.video-player .press-player-bar:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+.video-player .press-player-bar { touch-action: none; }
+
+@media (max-width: 480px) {
+    .video-player-controls {
+        gap: 0.6rem;
+        padding: 0.75rem 0.85rem;
+    }
+
+    .video-player-overlay {
+        width: 60px;
+        height: 60px;
     }
 }

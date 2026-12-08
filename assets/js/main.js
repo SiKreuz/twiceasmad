@@ -218,3 +218,129 @@ document.addEventListener('DOMContentLoaded', function() {
 
     updateOnScroll(); // set initial state on load
 });
+
+// Custom controls for self-hosted videos (layouts/shortcodes/video.html), styled like
+// the press-kit audio player. The <video> ships with native controls; they are only
+// swapped for the custom ones here, so without JS the video still plays. In
+// fullscreen the native controls come back, since the custom row isn't visible there.
+(function videoPlayers() {
+    const fmt = s => {
+        if (!isFinite(s)) return '–:––';
+        const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+        return m + ':' + (sec < 10 ? '0' : '') + sec;
+    };
+
+    document.querySelectorAll('[data-video-player]').forEach(root => {
+        const video = root.querySelector('video');
+        const overlay = root.querySelector('.video-player-overlay');
+        const controls = root.querySelector('.video-player-controls');
+        const playBtn = root.querySelector('[data-vp-play]');
+        const bar = root.querySelector('[data-vp-bar]');
+        const filled = root.querySelector('[data-vp-filled]');
+        const curEl = root.querySelector('[data-vp-current]');
+        const durEl = root.querySelector('[data-vp-duration]');
+        const muteBtn = root.querySelector('[data-vp-mute]');
+        const fsBtn = root.querySelector('[data-vp-fullscreen]');
+        if (!video || !controls || !playBtn || !bar) return;
+
+        video.controls = false;
+        overlay.hidden = false;
+        controls.hidden = false;
+        root.classList.add('is-enhanced');
+
+        const isFullscreen = () => (document.fullscreenElement || document.webkitFullscreenElement) === video;
+
+        const syncPlaying = () => {
+            const playing = !video.paused && !video.ended;
+            root.classList.toggle('is-playing', playing);
+            playBtn.classList.toggle('is-playing', playing);
+            playBtn.setAttribute('aria-label', playing ? 'Pause' : 'Abspielen');
+            overlay.hidden = playing;
+        };
+
+        const syncTime = () => {
+            const d = video.duration;
+            const t = video.currentTime;
+            filled.style.width = (d ? (t / d) * 100 : 0) + '%';
+            curEl.textContent = fmt(t);
+            bar.setAttribute('aria-valuenow', String(Math.floor(t)));
+            bar.setAttribute('aria-valuetext', fmt(t) + ' von ' + fmt(d));
+        };
+
+        const syncDuration = () => {
+            durEl.textContent = fmt(video.duration);
+            if (isFinite(video.duration)) bar.setAttribute('aria-valuemax', String(Math.floor(video.duration)));
+            syncTime();
+        };
+
+        const toggle = () => {
+            if (video.paused || video.ended) {
+                const p = video.play();
+                if (p && p.catch) p.catch(() => {});
+            } else {
+                video.pause();
+            }
+        };
+
+        playBtn.addEventListener('click', toggle);
+        overlay.addEventListener('click', toggle);
+        video.addEventListener('click', () => { if (!isFullscreen()) toggle(); });
+
+        ['play', 'pause', 'ended'].forEach(ev => video.addEventListener(ev, syncPlaying));
+        video.addEventListener('timeupdate', syncTime);
+        video.addEventListener('loadedmetadata', syncDuration);
+        video.addEventListener('durationchange', syncDuration);
+        if (video.readyState >= 1) syncDuration();
+
+        // Seeking: click or drag along the bar, arrow keys when it has focus.
+        const seekTo = clientX => {
+            if (!video.duration) return;
+            const rect = bar.getBoundingClientRect();
+            const ratio = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+            video.currentTime = ratio * video.duration;
+            syncTime();
+        };
+        let dragging = false;
+        bar.addEventListener('pointerdown', e => {
+            dragging = true;
+            bar.setPointerCapture(e.pointerId);
+            seekTo(e.clientX);
+        });
+        bar.addEventListener('pointermove', e => { if (dragging) seekTo(e.clientX); });
+        ['pointerup', 'pointercancel'].forEach(ev => bar.addEventListener(ev, () => { dragging = false; }));
+        bar.addEventListener('keydown', e => {
+            if (!video.duration) return;
+            const steps = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5 };
+            if (e.key in steps) video.currentTime = Math.max(0, Math.min(video.duration, video.currentTime + steps[e.key]));
+            else if (e.key === 'Home') video.currentTime = 0;
+            else if (e.key === 'End') video.currentTime = video.duration;
+            else return;
+            e.preventDefault();
+            syncTime();
+        });
+
+        if (muteBtn) {
+            muteBtn.addEventListener('click', () => { video.muted = !video.muted; });
+            video.addEventListener('volumechange', () => {
+                muteBtn.classList.toggle('is-muted', video.muted);
+                muteBtn.setAttribute('aria-label', video.muted ? 'Ton an' : 'Ton aus');
+            });
+        }
+
+        if (fsBtn) {
+            // iPhone Safari has no element fullscreen, only the native video one.
+            const enter = video.requestFullscreen || video.webkitRequestFullscreen || video.webkitEnterFullscreen;
+            if (!enter) {
+                fsBtn.hidden = true;
+            } else {
+                fsBtn.addEventListener('click', () => {
+                    const r = enter.call(video);
+                    if (r && r.catch) r.catch(() => {});
+                });
+                const onFsChange = () => { video.controls = isFullscreen(); };
+                document.addEventListener('fullscreenchange', onFsChange);
+                document.addEventListener('webkitfullscreenchange', onFsChange);
+            }
+        }
+    });
+}());

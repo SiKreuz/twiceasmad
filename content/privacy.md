@@ -1,6 +1,6 @@
 ---
 title: "Datenschutzerklärung"
-date: 2025-08-10
+date: 2026-12-08
 draft: false
 layout: "page"
 robots: "noindex, follow"
@@ -24,34 +24,15 @@ Diese Website ist eine statische Website, die mit Hugo generiert wird und ohne s
 
 ### 2.1 Unser Umgang mit Datenschutz
 
-Als statische Website erheben, speichern oder verarbeiten wir selbst keine personenbezogenen Daten auf unseren Servern. Beim Aufruf eingebetteter Inhalte von Drittanbietern (YouTube, Spotify) können jedoch durch diese Dienste Daten erhoben werden. Die Verarbeitung erfolgt nach deren eigenen Datenschutzbestimmungen.
+Als statische Website erheben, speichern oder verarbeiten wir selbst keine personenbezogenen Daten auf unseren Servern. Beim Aufruf eingebetteter Inhalte von Drittanbietern (Spotify) können jedoch durch diese Dienste Daten erhoben werden. Die Verarbeitung erfolgt nach deren eigenen Datenschutzbestimmungen.
 
 ## 3. Eingebettete Drittanbieter-Dienste
 
+Videos auf dieser Website werden direkt von unserem eigenen Webserver ausgeliefert; dabei werden keine Daten an Drittanbieter übermittelt.
+
 Unsere Website bindet Inhalte folgender Drittanbieter ein. Bei Interaktion mit diesen Inhalten können die jeweiligen Anbieter Daten über Sie verarbeiten:
 
-### 3.1 YouTube-Videos
-
-**Anbieter:** Google LLC (YouTube)  
-**Verantwortlicher:** Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA
-
-**Zweck:** Anzeige von Videoinhalten zu unserer Musik und unseren Auftritten.
-
-**Verarbeitung:**
-- Beim Aufruf eines eingebetteten YouTube-Videos wird Ihre IP-Adresse an Google übermittelt
-- YouTube kann Cookies und lokalen Speicher für Funktionalität und Analyse setzen
-- Wenn Sie bei Google eingeloggt sind, kann Ihr Nutzungsverhalten Ihrem Profil zugeordnet werden
-- Daten können in die USA übertragen und dort verarbeitet werden
-
-**Erweiterter Datenschutzmodus:** Wir verwenden, wo möglich, den erweiterten Datenschutzmodus von YouTube (youtube-nocookie.com), wodurch Cookies erst nach aktiver Interaktion gesetzt werden.
-
-**Rechtsgrundlage:** Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), wenn Sie das Video abspielen.
-
-**Speicherdauer:** Informationen zur Speicherdauer finden Sie in der [Datenschutzerklärung von Google](https://policies.google.com/privacy).
-
-**Ihre Rechte:** Sie können Ihre Einwilligung widerrufen, indem Sie das Video nicht abspielen. Weitere Informationen finden Sie in der [Datenschutzerklärung von Google](https://policies.google.com/privacy).
-
-### 3.2 Spotify-Artist-Profil
+### 3.1 Spotify-Artist-Profil
 
 **Anbieter:** Spotify AB, Regeringsgatan 19, 111 53 Stockholm, Schweden
 
@@ -79,17 +60,13 @@ Diese Website setzt selbst keine Cookies und verwendet keine eigenen Tracking-Te
 Die oben genannten eingebetteten Dienste können beim Interagieren Cookies setzen. Diese Cookies unterliegen den jeweiligen Datenschutz- und Cookie-Richtlinien der Anbieter.
 
 **Mögliche Cookie-Arten:**
-- **Funktionale Cookies:** Für Videowiedergabe, Musikstreaming und Widget-Funktionalität
+- **Funktionale Cookies:** Für Musikstreaming und Widget-Funktionalität
 - **Analyse-Cookies:** Zur Messung von Interaktionen und Verbesserung der Dienste
 - **Präferenz-Cookies:** Zur Speicherung von Einstellungen und Präferenzen
 
 ## 5. Datenübermittlung in Drittländer
 
-Einige eingebettete Dienste (YouTube/Google) haben ihren Sitz in den USA, einem Land ohne angemessenes Datenschutzniveau laut EU-Kommission. Die Übermittlung erfolgt auf Basis Ihrer ausdrücklichen Einwilligung.
-
-- **Google/YouTube:** Übermittlung auf Grundlage Ihrer Einwilligung und ggf. Standardvertragsklauseln
-
-Mit der Interaktion mit diesen Inhalten willigen Sie in die Übermittlung Ihrer Daten in diese Länder ein.
+Wir selbst übermitteln keine Daten in Drittländer. Spotify verarbeitet Daten überwiegend innerhalb der EU; ob und in welchem Umfang Spotify Daten in Drittländer übermittelt, richtet sich nach der [Datenschutzerklärung von Spotify](https://www.spotify.com/de/privacy).
 
 ## 6. Ihre Rechte nach DSGVO
 
@@ -121,7 +98,6 @@ Wir behalten uns vor, diese Datenschutzerklärung gelegentlich zu aktualisieren.
 
 Wenn Sie die Datenerhebung minimieren möchten:
 
-- **YouTube-Videos:** Nicht auf „Abspielen“ klicken
 - **Spotify-Inhalte:** Nicht mit dem Widget interagieren
 - **Konzertinfos:** Keine externen Ticket-Links öffnen
 - **Browser-Einstellungen:** Blockieren Sie Drittanbieter-Cookies
@@ -138,5 +114,4 @@ Bei Fragen oder Anliegen zum Datenschutz wenden Sie sich bitte an:
 [mail@twiceasmad.de](mailto:mail@twiceasmad.de)
 
 Für Anliegen zu einzelnen Diensten:
-- **YouTube/Google:** [Google Datenschutz-Kontakt](https://support.google.com/policies/contact/general_privacy_form)
 - **Spotify:** [Spotify Datenschutz-Kontakt](https://support.spotify.com/contact-privacy-office/)

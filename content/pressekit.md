@@ -11,7 +11,7 @@ factsheet:
   - label: "Herkunft"
     value: "München"
   - label: "Gegründet"
-    value: "2017"
+    value: "2018"
   - label: "Genre"
     value: "Pop · Indie · Reggae"
   - label: "Aktuelle Tour"

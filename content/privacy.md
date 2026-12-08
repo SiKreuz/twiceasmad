@@ -24,7 +24,7 @@ Diese Website ist eine statische Website, die mit Hugo generiert wird und ohne s
 
 ### 2.1 Unser Umgang mit Datenschutz
 
-Als statische Website erheben, speichern oder verarbeiten wir selbst keine personenbezogenen Daten auf unseren Servern. Beim Aufruf eingebetteter Inhalte von Drittanbietern (Spotify) können jedoch durch diese Dienste Daten erhoben werden. Die Verarbeitung erfolgt nach deren eigenen Datenschutzbestimmungen.
+Wir erheben so wenig Daten wie möglich. Für eine cookielose Reichweitenmessung setzen wir die Open-Source-Software Umami auf einem eigenen Server ein (siehe Abschnitt 4.2); dabei werden keine Daten an Dritte weitergegeben. Beim Aufruf eingebetteter Inhalte von Drittanbietern (Spotify) können zudem durch diese Dienste Daten erhoben werden. Die Verarbeitung erfolgt nach deren eigenen Datenschutzbestimmungen.
 
 ## 3. Eingebettete Drittanbieter-Dienste
 
@@ -49,13 +49,33 @@ Unsere Website bindet Inhalte folgender Drittanbieter ein. Bei Interaktion mit d
 
 **Ihre Rechte:** Sie können die Datenverarbeitung vermeiden, indem Sie das Widget nicht nutzen. Details finden Sie in der [Datenschutzerklärung von Spotify](https://www.spotify.com/de/privacy).
 
-## 4. Cookies und Tracking-Technologien
+## 4. Cookies und Webanalyse
 
 ### 4.1 Eigene Cookies
 
-Diese Website setzt selbst keine Cookies und verwendet keine eigenen Tracking-Technologien.
+Diese Website setzt selbst keine Cookies.
 
-### 4.2 Cookies von Drittanbietern
+### 4.2 Webanalyse mit Umami
+
+Um zu verstehen, wie unsere Website genutzt wird, und sie zu verbessern, verwenden wir die Open-Source-Webanalyse-Software [Umami](https://umami.is). Umami wird von uns selbst auf einem eigenen Server betrieben (umami.monsi.org); die erhobenen Daten werden nicht an Dritte, insbesondere nicht an den Hersteller der Software, übermittelt.
+
+**Verarbeitete Daten:**
+- Aufgerufene Seiten sowie Datum und Uhrzeit des Aufrufs
+- Referrer (die Website, von der Sie auf unsere Seite gekommen sind)
+- Browser, Betriebssystem, Gerätetyp, Bildschirmgröße und Spracheinstellung
+- Ungefährer Standort (Land/Region), abgeleitet aus der IP-Adresse
+- Interaktionen auf der Website, z. B. Klicks auf Links und Buttons (etwa zu Streaming-Diensten, Tickets oder dem Newsletter)
+- Technische Ladezeiten der Seite (Performance-Messwerte)
+
+**Funktionsweise:** Umami verwendet keine Cookies und speichert keine Informationen auf Ihrem Endgerät. Ihre IP-Adresse wird nur kurzzeitig verarbeitet, um daraus zusammen mit Browserkennung und einem regelmäßig wechselnden Zufallswert (Salt) eine anonymisierte Besuchskennung zu berechnen. Die IP-Adresse selbst wird nicht gespeichert. Da sich der Zufallswert regelmäßig ändert, können Besuche nicht über längere Zeit derselben Person zugeordnet werden. Eine Zusammenführung mit anderen Daten oder ein seitenübergreifendes Tracking findet nicht statt.
+
+**Rechtsgrundlage:** Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt in der statistischen Auswertung der Nutzung unserer Website, um unser Angebot zu verbessern und die Reichweite unserer Inhalte zu messen. Da keine Informationen auf Ihrem Endgerät gespeichert oder ausgelesen werden, ist keine Einwilligung nach § 25 TDDDG erforderlich.
+
+**Speicherdauer:** Die Statistikdaten werden nur so lange gespeichert, wie sie für die Auswertung der Websitenutzung erforderlich sind, und anschließend gelöscht.
+
+**Widerspruch:** Sie können der Verarbeitung jederzeit widersprechen. Aktivieren Sie dazu in Ihrem Browser die „Do Not Track“-Einstellung; in diesem Fall werden keine Daten an Umami übermittelt. Alternativ können Sie den Aufruf von umami.monsi.org mit einem Content-Blocker unterbinden oder uns per E-Mail kontaktieren.
+
+### 4.3 Cookies von Drittanbietern
 
 Die oben genannten eingebetteten Dienste können beim Interagieren Cookies setzen. Diese Cookies unterliegen den jeweiligen Datenschutz- und Cookie-Richtlinien der Anbieter.
 
@@ -88,7 +108,7 @@ Unsere Website richtet sich nicht an Kinder unter 13 Jahren. Wir erheben wissent
 
 ## 8. Datensicherheit
 
-Wir verarbeiten selbst keine personenbezogenen Daten, erwarten aber von den eingebetteten Drittanbietern angemessene Sicherheitsmaßnahmen. Für die Sicherheit der bei Drittanbietern verarbeiteten Daten übernehmen wir keine Gewähr.
+Die Webanalyse-Daten (Abschnitt 4.2) werden auf unserem eigenen Server verarbeitet und ausschließlich verschlüsselt (HTTPS) übertragen. Von den eingebetteten Drittanbietern erwarten wir angemessene Sicherheitsmaßnahmen. Für die Sicherheit der bei Drittanbietern verarbeiteten Daten übernehmen wir keine Gewähr.
 
 ## 9. Änderungen dieser Datenschutzerklärung
 
@@ -98,6 +118,7 @@ Wir behalten uns vor, diese Datenschutzerklärung gelegentlich zu aktualisieren.
 
 Wenn Sie die Datenerhebung minimieren möchten:
 
+- **Webanalyse:** „Do Not Track“ im Browser aktivieren (siehe Abschnitt 4.2)
 - **Spotify-Inhalte:** Nicht mit dem Widget interagieren
 - **Konzertinfos:** Keine externen Ticket-Links öffnen
 - **Browser-Einstellungen:** Blockieren Sie Drittanbieter-Cookies
@@ -105,7 +126,8 @@ Wenn Sie die Datenerhebung minimieren möchten:
 
 ## 11. Rechtsgrundlage im Überblick
 
-Die Verarbeitung durch eingebettete Drittanbieter erfolgt ausschließlich auf Basis Ihrer ausdrücklichen Einwilligung durch Interaktion mit den Inhalten. Sie können diese Einwilligung jederzeit widerrufen, indem Sie nicht interagieren.
+- **Webanalyse mit Umami:** Berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO), siehe Abschnitt 4.2.
+- **Eingebettete Drittanbieter:** Die Verarbeitung erfolgt auf Basis Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) durch Interaktion mit den Inhalten. Sie können diese Einwilligung jederzeit widerrufen, indem Sie nicht interagieren.
 
 ## 12. Kontakt für Datenschutzanliegen
 

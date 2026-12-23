@@ -31,13 +31,13 @@
       <source src="{{ $video.RelPermalink }}" type="video/mp4">
     </video>
     <button class="video-player-overlay" type="button" aria-label="Abspielen" hidden>
-      {{ partial "icons/icon" (dict "vendor" "bootstrap" "name" "play-fill" "size" "2.4em") }}
+      {{ partial "icons/icon" (dict "vendor" "lucide" "name" "play" "size" "2.4em") }}
     </button>
   </div>
   <div class="video-player-controls" hidden>
     <button class="press-player-btn" type="button" aria-label="Abspielen" data-vp-play>
-      <span class="press-icon-play">{{ partial "icons/icon" (dict "vendor" "bootstrap" "name" "play-fill" "size" "1.2em") }}</span>
-      <span class="press-icon-pause">{{ partial "icons/icon" (dict "vendor" "bootstrap" "name" "pause-fill" "size" "1.2em") }}</span>
+      <span class="press-icon-play">{{ partial "icons/icon" (dict "vendor" "lucide" "name" "play" "size" "1.2em") }}</span>
+      <span class="press-icon-pause">{{ partial "icons/icon" (dict "vendor" "lucide" "name" "pause" "size" "1.2em") }}</span>
     </button>
     <div class="press-player-body">
       {{ with $title }}<span class="press-track-title">{{ . }}</span>{{ end }}
@@ -53,11 +53,11 @@
       </div>
     </div>
     <button class="video-player-icon" type="button" aria-label="Ton aus" data-vp-mute>
-      <span class="video-icon-sound">{{ partial "icons/icon" (dict "vendor" "bootstrap" "name" "volume-up-fill" "size" "1.35em") }}</span>
-      <span class="video-icon-muted">{{ partial "icons/icon" (dict "vendor" "bootstrap" "name" "volume-mute-fill" "size" "1.35em") }}</span>
+      <span class="video-icon-sound">{{ partial "icons/icon" (dict "vendor" "lucide" "name" "volume-2" "size" "1.35em") }}</span>
+      <span class="video-icon-muted">{{ partial "icons/icon" (dict "vendor" "lucide" "name" "volume-x" "size" "1.35em") }}</span>
     </button>
     <button class="video-player-icon" type="button" aria-label="Vollbild" data-vp-fullscreen>
-      {{ partial "icons/icon" (dict "vendor" "bootstrap" "name" "fullscreen" "size" "1.15em") }}
+      {{ partial "icons/icon" (dict "vendor" "lucide" "name" "maximize" "size" "1.15em") }}
     </button>
   </div>
 </div>

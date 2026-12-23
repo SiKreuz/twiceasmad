@@ -21,3 +21,9 @@ Ahornring 34
 ## Verbraucherstreitbeilegung / Universalschlichtungsstelle
 
 Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+
+## Icons und Marken
+
+Die Bedienelemente nutzen Icons von [Lucide](https://lucide.dev), teils basierend auf Feather ([Lizenztexte](/licenses/lucide.txt)).
+
+Die Logos der Streaming- und Social-Media-Plattformen sind Marken der jeweiligen Inhaber. Sie dienen nur als Verweis auf unsere dortigen Profile und Veröffentlichungen.

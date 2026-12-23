@@ -148,9 +148,14 @@ body {
     border-radius: 50%;
     color: #fff;
     text-decoration: none;
-    font-size: 1.2rem;
     transition: all 0.3s ease;
     backdrop-filter: blur(10px);
+}
+
+/* Whole, even pixel sizes in the circles keep the icons exactly centered */
+.hero-social-link svg {
+    width: 24px;
+    height: 24px;
 }
 
 .hero-social-link:hover {
@@ -566,9 +571,10 @@ body {
 }
 
 .social-link svg {
-    width: 20px;
-    height: 20px;
-    flex: 0 0 20px;
+    width: 22px;
+    height: 22px;
+    flex: 0 0 22px;
+    color: #fff;
 }
 
 .footer-bottom {
@@ -714,9 +720,8 @@ body {
     }
 
     .hero-social-link {
-        width: 45px;
-        height: 45px;
-        font-size: 1.1rem;
+        width: 46px;
+        height: 46px;
     }
 
     .nav-menu {
@@ -794,7 +799,11 @@ body {
     .hero-social-link {
         width: 40px;
         height: 40px;
-        font-size: 1rem;
+    }
+
+    .hero-social-link svg {
+        width: 22px;
+        height: 22px;
     }
 
     .cta-button {
@@ -1091,7 +1100,8 @@ body {
     margin-bottom: 1.5rem;
 }
 
-/* Streaming Platform Links */
+/* Streaming Platform Links. The logos stay black, also on hover, and at least 21px:
+   see the brand rules in assets/icons/README.md */
 .streaming-links {
     display: flex;
     gap: 1rem;
@@ -1103,30 +1113,33 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 45px;
-    height: 45px;
+    width: 48px;
+    height: 48px;
     background: rgba(var(--color-primary-rgb), 0.1);
     border: 2px solid rgba(var(--color-primary-rgb), 0.3);
     border-radius: 50%;
-    color: var(--color-primary);
     text-decoration: none;
-    font-size: 1.1rem;
     transition: all 0.3s ease;
 }
 
+/* Set on the svg, since the link styles in .section-content override the link color */
+.streaming-link svg {
+    width: 26px;
+    height: 26px;
+    color: #000;
+}
+
 .streaming-link:hover {
-    background: var(--color-primary);
-    border-color: var(--color-primary-600);
-    color: #fff;
+    background: rgba(var(--color-primary-rgb), 0.2);
+    border-color: var(--color-primary);
     transform: translateY(-2px);
     box-shadow: 0 6px 16px rgba(var(--color-primary-rgb), 0.3);
 }
 
 .streaming-link:focus-visible {
     outline: none;
-    background: var(--color-primary);
-    border-color: var(--color-primary-600);
-    color: #fff;
+    background: rgba(var(--color-primary-rgb), 0.2);
+    border-color: var(--color-primary);
     box-shadow: 0 0 0 3px rgba(var(--color-primary-rgb), 0.25);
 }
 
@@ -1231,7 +1244,7 @@ altcha-widget {
     .streaming-links {
         width: 100%;
         flex-wrap: wrap;
-        justify-content: start;
+        gap: 0.5rem;
     }
 }
 

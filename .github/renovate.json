@@ -4,18 +4,5 @@
   "labels": ["dependencies"],
   "timezone": "Europe/Berlin",
   "schedule": ["before 6am on monday"],
-  "minimumReleaseAge": "3 days",
-  "packageRules": [
-    {
-      "description": "Hugo modules are all marked indirect, since no Go code imports them; Renovate skips indirect modules by default",
-      "matchManagers": ["gomod"],
-      "matchDepTypes": ["indirect"],
-      "enabled": true
-    },
-    {
-      "description": "Group the icon packs, which come from the same repository",
-      "groupName": "icons",
-      "matchPackageNames": ["github.com/hugomods/icons/**"]
-    }
-  ]
+  "minimumReleaseAge": "3 days"
 }

@@ -24,11 +24,11 @@
               {{ if .url }}
                 {{ if eq .name "Email" }}
                   <a href="mailto:{{ .url }}" class="hero-social-link" aria-label="{{ .name }}" data-umami-event="Hero Social Click" data-umami-event-platform="{{ .name }}">
-                    {{ partial "icons/icon" (dict "vendor" .vendor "name" .icon "size" "1.2em") }}
+                    {{ partial "icons/icon" (dict "vendor" .vendor "name" .icon) }}
                   </a>
                 {{ else }}
                   <a href="{{ .url }}" class="hero-social-link" target="_blank" rel="noopener" aria-label="{{ .name }}" data-umami-event="Hero Social Click" data-umami-event-platform="{{ .name }}">
-                    {{ partial "icons/icon" (dict "vendor" .vendor "name" .icon "size" "1.2em") }}
+                    {{ partial "icons/icon" (dict "vendor" .vendor "name" .icon) }}
                   </a>
                 {{ end }}
               {{ end }}

@@ -6,12 +6,12 @@ description: "Kontakt zu twiceasmad: Booking-Anfragen für Konzerte und Festival
 ---
 
 <div class="contact-grid">
-{{< contact-card title="Booking" icon="music-note-beamed" email="bookingEmail" type="booking" cta="Booking anfragen" featured="true" >}}Du planst ein Konzert oder Festival und willst uns dabei haben? Schick uns Datum, Ort und ein paar Eckdaten. Wir melden uns schnell bei dir.{{< /contact-card >}}
-{{< contact-card title="Allgemeine Anfragen" icon="chat-dots" email="generalEmail" type="general" cta="Nachricht schreiben" >}}Presse, Interviews, Kooperationen oder Fragen zum Merch? Schreib uns, wir freuen uns über deine Nachricht.{{< /contact-card >}}
+{{< contact-card title="Booking" icon="music" email="bookingEmail" type="booking" cta="Booking anfragen" featured="true" >}}Du planst ein Konzert oder Festival und willst uns dabei haben? Schick uns Datum, Ort und ein paar Eckdaten. Wir melden uns schnell bei dir.{{< /contact-card >}}
+{{< contact-card title="Allgemeine Anfragen" icon="message-circle-more" email="generalEmail" type="general" cta="Nachricht schreiben" >}}Presse, Interviews, Kooperationen oder Fragen zum Merch? Schreib uns, wir freuen uns über deine Nachricht.{{< /contact-card >}}
 </div>
 
 <a class="contact-press" href="/pressekit/" data-umami-event="Contact Presskit Click">
-<span class="contact-icon">{{< icons/icon vendor="bootstrap" name="newspaper" size="1.4em" >}}</span>
+<span class="contact-icon">{{< icons/icon vendor="lucide" name="newspaper" size="1.4em" >}}</span>
 <span class="contact-press-text"><strong>Pressekit</strong><span>Bio, Pressefotos, Hörproben, Tech-Rider und Onepager – alles für Presse und Veranstalter an einem Ort.</span></span>
 <span class="cta-button cta-button--outline"><span class="cta-content">Zum Pressekit →</span></span>
 </a>

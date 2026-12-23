@@ -54,10 +54,10 @@ photos:
 downloads:
   - title: "Onepager (PDF)"
     file: "press/twiceasmad-onepager.pdf"
-    icon: "file-earmark-pdf"
+    icon: "file-text"
   - title: "Techrider (PDF)"
     file: "press/twiceasmad-techrider.pdf"
-    icon: "file-earmark-pdf"
+    icon: "file-text"
 ---
 
 twiceasmad ist eine sechsköpfige Indie-Pop-Band aus München – mit wuchtigen Bläsern, bissigem Rap und einer kompromisslosen Live-DNA. Irgendwo zwischen [Bilderbuch](https://www.bilderbuch-musik.at/), [SEEED](https://www.seeed.de/) und [Von Wegen Lisbeth](https://vonwegenlisbeth.de/) entsteht ein dicker, ehrlicher Deutschpop-Sound. Nach dem Debütalbum „Stranieri“ (2025) und der Support-Tour mit Monobo Son ist die Band 2026 mit der „Yab Yum Tour“ durch Deutschland, Österreich und die Schweiz unterwegs.

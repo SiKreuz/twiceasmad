@@ -84,8 +84,8 @@
                         {{ with $res }}
                         <div class="press-player" data-src="{{ .RelPermalink }}">
                             <button class="press-player-btn" aria-label="Abspielen">
-                                <span class="press-icon-play">{{ partial "icons/icon" (dict "vendor" "bootstrap" "name" "play-fill" "size" "1.2em") }}</span>
-                                <span class="press-icon-pause">{{ partial "icons/icon" (dict "vendor" "bootstrap" "name" "pause-fill" "size" "1.2em") }}</span>
+                                <span class="press-icon-play">{{ partial "icons/icon" (dict "vendor" "lucide" "name" "play" "size" "1.2em") }}</span>
+                                <span class="press-icon-pause">{{ partial "icons/icon" (dict "vendor" "lucide" "name" "pause" "size" "1.2em") }}</span>
                             </button>
                             <div class="press-player-body">
                                 <span class="press-track-title">{{ $title }}</span>
@@ -145,7 +145,7 @@
                     </a>
                     <figcaption>
                         {{ with $credit }}<span class="press-photo-credit">{{ . }}</span>{{ else }}<span></span>{{ end }}
-                        <a class="press-photo-download" href="{{ .RelPermalink }}" download>{{ partial "icons/icon" (dict "vendor" "bootstrap" "name" "download" "size" "1em") }} Download</a>
+                        <a class="press-photo-download" href="{{ .RelPermalink }}" download>{{ partial "icons/icon" (dict "vendor" "lucide" "name" "download" "size" "1em") }} Download</a>
                     </figcaption>
                 </figure>
                 {{ end }}
@@ -164,9 +164,9 @@
             {{ range .Params.downloads }}{{ if resources.Get .file }}{{ $hasDl = true }}{{ end }}{{ end }}
             <div class="press-downloads">
                 {{ range .Params.downloads }}
-                {{ $title := .title }}{{ $icon := .icon | default "file-earmark-pdf" }}
+                {{ $title := .title }}{{ $icon := .icon | default "file-text" }}
                 {{ with resources.Get .file }}
-                <a class="cta-button" href="{{ .RelPermalink }}" download><span class="cta-content">{{ partial "icons/icon" (dict "vendor" "bootstrap" "name" $icon "size" "1.1em") }} {{ $title }}</span></a>
+                <a class="cta-button" href="{{ .RelPermalink }}" download><span class="cta-content">{{ partial "icons/icon" (dict "vendor" "lucide" "name" $icon "size" "1.1em") }} {{ $title }}</span></a>
                 {{ end }}
                 {{ end }}
             </div>

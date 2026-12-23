@@ -1,0 +1,18 @@
+{{- /*
+  Inlines assets/icons/<vendor>/<name>.svg.
+  vendor: "lucide" (UI icons) or "brands" (platform logos)
+  name:   file name without extension
+  size:   width and height, default 1em
+*/ -}}
+{{- $path := printf "icons/%s/%s.svg" .vendor .name -}}
+{{- $size := .size | default "1em" -}}
+{{- with resources.Get $path -}}
+  {{- $tag := index (findRE `<svg[^>]*>` .Content 1) 0 -}}
+  {{- $new := $tag | replaceRE `\s(width|height|class)="[^"]*"` "" -}}
+  {{- /* Lucide icons are outlines (fill="none"); logos have no fill of their own */ -}}
+  {{- if not (findRE `\sfill="` $new) }}{{ $new = replace $new "<svg" `<svg fill="currentColor"` }}{{ end -}}
+  {{- $new = replace $new "<svg" (printf `<svg aria-hidden="true" width="%s" height="%s"` $size $size) -}}
+  {{- replace .Content $tag $new | safeHTML -}}
+{{- else -}}
+  {{- errorf "icon %s not found" $path -}}
+{{- end -}}

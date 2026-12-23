@@ -114,11 +114,11 @@
                       {{ if .url }}
                         {{ if eq .name "Email" }}
                           <a href="mailto:{{ .url }}" class="streaming-link" aria-label="{{ .name }}" data-umami-event="Presskit Social Click" data-umami-event-platform="{{ .name }}">
-                            {{ partial "icons/icon" (dict "vendor" .vendor "name" .icon "size" "1.1em") }}
+                            {{ partial "icons/icon" (dict "vendor" .vendor "name" .icon) }}
                           </a>
                         {{ else }}
                           <a href="{{ .url }}" class="streaming-link" target="_blank" rel="noopener" aria-label="{{ .name }}" data-umami-event="Presskit Social Click" data-umami-event-platform="{{ .name }}">
-                            {{ partial "icons/icon" (dict "vendor" .vendor "name" .icon "size" "1.1em") }}
+                            {{ partial "icons/icon" (dict "vendor" .vendor "name" .icon) }}
                           </a>
                         {{ end }}
                       {{ end }}
